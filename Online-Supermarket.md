@@ -1,0 +1,11 @@
+ Fresh and quality products for our millions of shoppers at UAE
+
+Have you ever thought of ordering fruits and vegetables, organic food, confectionaries, eggs & meat, dates & nuts and lifestyle products on a few clicks? Quoodo is the emerging home shopping website with more than 7000 products from 100 plus merchants and renowned brands ready to dispatch your orders at home with no shipping charges. From a variety of household items, fresh produce, toiletries, baked goods and much more at one single online grocery store. You can login to make online grocery shopping from thousands of items listed with product specification, benefits of product that too with real time chat with our support team before making a purchase with us.
+
+Quoodo is emerging as the largest Online Supermarket in the UAE by connecting hundreds of merchants and brands, to serve millions of customers in the emirates of Dubai, Sharjah, Ajman, Um Al Quwain, Ras Al Khaima and Fujairah. With an efficient supply chain network, we have been delivering customer orders nonstop round the clock, making grocery shopping a new experience. Customers can check out for special offers and other promotions making your purchase more exciting and rewarding. We offer options to choose payment method and delivery schedule at customer convenience. The real time chat will enable every customer to ensure the products they intend purchase is up to their expectation and quality assured. With a superior quality conscious approach, Quoodo is certified for best food safety practices, ensuring delivery of quality products to our customers. We are ensuring all our supply chain activities are strictly monitored for height degree of food safety protocols enabling customer confidence to every purchase on our online store.
+
+We currently deliver in the emirate of Dubai, Ajman, Umm Al Quwain, Ras Al Khaima and Fujairah, maintaining on time free delivery.
+
+Schedule Delivery - Customers can pick their delivery date and time. You can ill your cart and book your delivery at your convenience from Quoodo grocery store
+Real Time Chat - Speak to our customer team while you make an order. Be sure about your products before you order groceries online .
+Express Delivery - Call us for express delivery on 052 82 62 303
