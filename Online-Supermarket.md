@@ -9,3 +9,4 @@ We currently deliver in the emirate of Dubai, Ajman, Umm Al Quwain, Ras Al Khaim
 Schedule Delivery - Customers can pick their delivery date and time. You can ill your cart and book your delivery at your convenience from Quoodo grocery store
 Real Time Chat - Speak to our customer team while you make an order. Be sure about your products before you order groceries online .
 Express Delivery - Call us for express delivery on 052 82 62 303
+https://www.quoodo.com/
